@@ -1,0 +1,32 @@
+[
+  {
+    "id": "session-001",
+    "studentId": "student-existing-001",
+    "tutorId": "tutor-001",
+    "subject": "math",
+    "scheduledTime": "Wed 5pm",
+    "price": 45,
+    "pricingTier": "normal",
+    "status": "scheduled"
+  },
+  {
+    "id": "session-002",
+    "studentId": "student-existing-002",
+    "tutorId": "tutor-002",
+    "subject": "english",
+    "scheduledTime": "Tue 6pm",
+    "price": 40,
+    "pricingTier": "normal",
+    "status": "scheduled"
+  },
+  {
+    "id": "session-003",
+    "studentId": "student-existing-003",
+    "tutorId": "tutor-003",
+    "subject": "chemistry",
+    "scheduledTime": "Sun 11am",
+    "price": 50,
+    "pricingTier": "normal",
+    "status": "scheduled"
+  }
+]

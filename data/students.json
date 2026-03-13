@@ -1,0 +1,26 @@
+[
+  {
+    "id": "student-001",
+    "name": "Ethan Brooks",
+    "subject": "math",
+    "level": "high-school",
+    "requestedTime": "Mon 4pm",
+    "maxBudget": 60
+  },
+  {
+    "id": "student-002",
+    "name": "Sofia Ramirez",
+    "subject": "english",
+    "level": "college",
+    "requestedTime": "Thu 6pm",
+    "maxBudget": 55
+  },
+  {
+    "id": "student-003",
+    "name": "Liam Foster",
+    "subject": "chemistry",
+    "level": "high-school",
+    "requestedTime": "Thu 5pm",
+    "maxBudget": 70
+  }
+]

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Tutoring Center Manager</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Operations Dashboard</p>
+        <h1>AI Tutoring Center Manager</h1>
+        <p class="hero-copy">
+          Review how the manager agent matches students to tutors, books sessions,
+          and adjusts pricing from current demand.
+        </p>
+        <div class="hero-actions">
+          <button id="run-manager" class="primary-button">Run ManagerAgent</button>
+          <span id="status-pill" class="status-pill">Ready</span>
+        </div>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel panel-accent">
+          <div class="panel-heading">
+            <p class="panel-kicker">Manager</p>
+            <h2>Responsibilities</h2>
+          </div>
+          <ul id="responsibilities" class="tag-list"></ul>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <p class="panel-kicker">Demand</p>
+            <h2>Pricing Snapshot</h2>
+          </div>
+          <div id="demand-report" class="stack"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <p class="panel-kicker">Pipeline</p>
+          <h2>Student Matching and Scheduling</h2>
+        </div>
+        <div id="session-results" class="result-grid"></div>
+      </section>
+    </main>
+
+    <template id="demand-card-template">
+      <article class="metric-card">
+        <div class="metric-header">
+          <h3 data-role="name"></h3>
+          <span data-role="tier" class="tier-badge"></span>
+        </div>
+        <p data-role="rate" class="metric-number"></p>
+        <p data-role="bookings" class="metric-copy"></p>
+      </article>
+    </template>
+
+    <template id="session-card-template">
+      <article class="session-card">
+        <div class="session-header">
+          <div>
+            <p data-role="student" class="session-student"></p>
+            <p data-role="subject" class="session-subject"></p>
+          </div>
+          <span data-role="score" class="score-chip"></span>
+        </div>
+        <dl class="session-details">
+          <div>
+            <dt>Tutor</dt>
+            <dd data-role="tutor"></dd>
+          </div>
+          <div>
+            <dt>Scheduled</dt>
+            <dd data-role="time"></dd>
+          </div>
+          <div>
+            <dt>Price</dt>
+            <dd data-role="price"></dd>
+          </div>
+          <div>
+            <dt>Demand</dt>
+            <dd data-role="demand"></dd>
+          </div>
+        </dl>
+        <p data-role="rationale" class="session-rationale"></p>
+      </article>
+    </template>
+
+    <script type="module" src="/public/app.js"></script>
+  </body>
+</html>

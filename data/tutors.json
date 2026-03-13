@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tutor-001",
+    "name": "Maya Chen",
+    "subjects": ["math", "physics"],
+    "specialties": ["math"],
+    "levels": ["middle-school", "high-school"],
+    "availability": ["Mon 4pm", "Wed 5pm", "Sat 10am"],
+    "baseRate": 45
+  },
+  {
+    "id": "tutor-002",
+    "name": "Jordan Alvarez",
+    "subjects": ["english", "history"],
+    "specialties": ["english"],
+    "levels": ["high-school", "college"],
+    "availability": ["Tue 6pm", "Thu 6pm", "Sat 1pm"],
+    "baseRate": 40
+  },
+  {
+    "id": "tutor-003",
+    "name": "Priya Patel",
+    "subjects": ["chemistry", "math"],
+    "specialties": ["chemistry"],
+    "levels": ["high-school", "college"],
+    "availability": ["Mon 4pm", "Thu 5pm", "Sun 11am"],
+    "baseRate": 50
+  }
+]
